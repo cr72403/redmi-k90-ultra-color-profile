@@ -1,0 +1,50 @@
+{
+  "name": "REDMI K90 Ultra 华星屏调色参数（HyperOS 高级模式）",
+  "confirmed_at": "2026-12-28",
+  "device": {
+    "brand": "Redmi",
+    "model": "M332BF",
+    "device": "warsaw",
+    "marketing_name": "REDMI K90 Ultra",
+    "panel": "华星屏（用户确认）",
+    "android": "17",
+    "sdk": 37,
+    "os": "HyperOS 4.0",
+    "os_incremental": "OS4.0.11.0.XHPCNXM",
+    "resolution": "1280x2772",
+    "density": 520
+  },
+  "expert_data": {
+    "color_gamut": 2,
+    "color_r": 228,
+    "color_g": 223,
+    "color_b": 255,
+    "color_hue": 0,
+    "color_saturation": 4,
+    "color_value": 0,
+    "contrast_ratio": 8,
+    "gamma": 218
+  },
+  "system_settings": {
+    "screen_mode_type": 2,
+    "display_color_mode": 268,
+    "screen_true_tone": 0,
+    "screen_paper_mode_enabled": 0
+  },
+  "original_expert_data": {
+    "color_gamut": 2,
+    "color_r": 220,
+    "color_g": 222,
+    "color_b": 255,
+    "color_hue": 0,
+    "color_saturation": 0,
+    "color_value": 0,
+    "contrast_ratio": 0,
+    "gamma": 218
+  },
+  "notes": [
+    "色域 P3（color_gamut=2），饱和度为 +4，对比度为 +8，其余为默认值。",
+    "亮度、自动亮度不属于色彩配置，会随环境变化。",
+    "不同批次面板可能存在差异，建议当作调色起点再按观感微调。"
+  ]
+}
